@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Thi Trắc Nghiệm Trực Tuyến</title>
+    <style>
+        
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; 
+    line-height: 1.6; 
+
+    background: url('https://img.powerpoint.com.vn/uploads/2019/06/09/hinh-nen-powerpoint-don-gian-voi-tong-mau-am_092720616.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat; 
+}
+.form-wrapper {
+    max-width: 600px; 
+    margin: auto; 
+    padding: 20px; 
+    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+input[type="submit"] {
+    background-color: #FF9900; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: auto;
+    margin-top: 20px; 
+}
+
+input[type="submit"]:hover {
+    background-color: #FF6600; /* Sẫm màu khi hover */
+    transition: background-color 0.3s;
+}
+form label, form input, form textarea {
+    display: block; 
+    width: 100%; 
+}
+
+input[type="submit"] {
+    width: auto;
+    margin-top: 20px; 
+}
+
+header {
+    background-color: #FF9900; 
+    color: #ffffff;
+    padding: 10px 0;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 2em; 
+}
+
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0; 
+}
+
+nav ul li {
+    display: inline-block; 
+    margin-right: -4px; 
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px; 
+    display: block; 
+}
+
+nav a:hover {
+    background-color: #FF6600; 
+    transition: background-color 0.3s; 
+}
+
+
+
+
+h2 {
+    color: #333333; 
+    margin-top: 0; 
+}
+
+
+.exam-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.exam-item {
+    margin-bottom: 5px; /
+}
+
+.exam-link {
+    text-decoration: none;
+    color: #0056b3; /* Màu sắc link theo theme của header */
+    display: block;
+    padding: 10px;
+
+    border-left: 4px solid #0056b3; /* Dải màu trang trí bên trái */
+}
+
+.exam-link:hover {
+    background-color: #e9e9e9;
+    transition: background-color 0.3s;
+}
+
+/* Định dạng cho nút bấm */
+.submit-button {
+    background-color: #28a745; /* Màu nền xanh lá */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.submit-button:hover {
+    background-color: #218838; /* Sẫm màu khi hover */
+    transition: background-color 0.3s;
+}
+
+
+
+/* Phần footer */
+footer {
+    background-color: #FF9900;
+    color: #333;
+    text-align: center;
+    padding: 20px 0;
+    position:relative; 
+    bottom: 0; 
+    left: 0; 
+    width: 100%;
+    clear: both;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Thi Trắc Nghiệm Online</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="Ftrangchu.php">Trang Chủ</a></li>
+                <li><a href="ThemExams.html">Thêm kỳ thi</a></li>
+                <li><a href="FThemcauhoi.php">Thêm câu hỏi</a></li>
+                
+                <li><a href="login_form.html">Đăng Xuất</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="form-wrapper">
+    <h2>Thêm Kỳ Thi Mới</h2>
+
+    <form action="add_exam.php" method="post">
+        <p>
+            <label for="exam_name">Tên Kỳ Thi:</label>
+            <input type="text" name="exam_name" id="exam_name" required>
+        </p>
+        <p>
+            <label for="description">Mô Tả:</label>
+            <textarea name="description" id="description" rows="4"></textarea>
+        </p>
+        <p>
+            <label for="duration_minutes">Thời Lượng (phút):</label>
+            <input type="number" name="duration_minutes" id="duration_minutes" required>
+        </p>
+        <p>
+            <input type="submit" value="Thêm Kỳ Thi">
+        </p>
+    </form>
+  </div>
+    <footer>
+        <p>&copy; 2024 Thi Trắc Nghiệm Online !</p>
+    </footer>
+</body>
+</html>

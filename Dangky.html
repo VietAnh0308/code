@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dangky Form</title>
+    <link rel="stylesheet" href="Dangky.css">
+    <script>
+        function validateForm() {
+    var password = document.forms["registrationForm"]["password"].value;
+    var confirmPassword = document.forms["registrationForm"]["confirm_password"].value;
+    
+    if(password.length < 8) {
+        alert("Mật khẩu phải dài ít nhất 8 ký tự.");
+        return false;
+    }
+    
+    if(password !== confirmPassword) {
+        alert("Mật khẩu nhập lại không khớp.");
+        return false;
+    }
+    
+    return true;
+}
+    </script>
+</head>
+<body>
+    <div class="container">
+        <form name="registrationForm" action="Dangky.php" onsubmit="return validateForm()" method="post">
+            <h2>Đăng Ký</h2>
+            <input type="text" name="fullname" placeholder="Full name" required>
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="email" name="email" placeholder="Email" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" title="Vui lòng nhập địa chỉ email hợp lệ">
+            <input type="password" name="password" placeholder="Password" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Phải chứa ít nhất một số và một chữ cái viết hoa và viết thường và ít nhất 8 ký tự trở lên">
+            <input type="password" name="confirm_password" placeholder=" Comfirm password" required>
+            <button type="submit">Đăng ký</button>
+        </form>
+        <p>Bạn đã có tài khoản? <a href="login_form.html">Đăng nhập</a></p>
+    </div>
+</body>
+</html>
